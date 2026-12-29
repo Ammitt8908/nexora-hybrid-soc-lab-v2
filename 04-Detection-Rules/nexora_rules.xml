@@ -1,0 +1,23 @@
+<group name="nexora,">
+
+  <!-- Rule 100201: Detect sudo attempts targeting /root or sensitive paths -->
+  <rule id="100201" level="10">
+    <if_sid>5404</if_sid>
+    <match>/root|/etc/shadow|/etc/sudoers</match>
+    <mitre>
+      <id>T1548.003</id>
+    </mitre>
+    <description>NEXORA: Repeated failed sudo attempts targeting a sensitive path.</description>
+  </rule>
+
+  <!-- Rule 100202: High-priority alert for real-time FIM additions in /home/amit/fim-test -->
+  <rule id="100202" level="10">
+    <if_sid>554</if_sid>
+    <field name="file">^/home/amit/fim-test/</field>
+    <mitre>
+      <id>T1105</id>
+    </mitre>
+    <description>NEXORA: New file dropped in monitored directory (/home/amit/fim-test).</description>
+  </rule>
+
+</group>

@@ -28,6 +28,10 @@ A hands-on hybrid Windows and Linux Security Operations Center (SOC) home lab bu
   - **Rule `100201` (Level 10):** Repeated failed `sudo` attempts targeting sensitive paths (`/root`, `/etc/shadow`, `/etc/sudoers`) — mapped to MITRE **`T1548.003`**
   - **Rule `100202` (Level 10):** Real-time file drops in `/home/amit/fim-test/` — mapped to MITRE **`T1105`**
 
+### Incident Response & Timeline ([`05-Incident-Response/`](./05-Incident-Response))
+- **Incident Report:** [`incident-report-ubuntu-lab.md`](./05-Incident-Response/incident-report-ubuntu-lab.md) (`NEXORA-IR-2026-001`)
+  - Reconstructed end-to-end attack timeline correlating **Rule `100202`** (`T1105`) and **Rule `100201`** (`T1548.003`) on `ubuntu-lab` with triage steps, hashes, and hardening recommendations
+
 ## Evidence & Screenshots
 All alert screenshots and dashboard views are stored in [`07-Screenshots/`](./07-Screenshots).
 
